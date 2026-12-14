@@ -1,0 +1,305 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+
+/* BODY */
+
+body {
+    margin: 0;
+    background: #faf5f8;
+    font-family: 'DM Sans', sans-serif;
+    color: #594553;
+}
+
+
+/* HEADER */
+
+.main-heading {
+    background: linear-gradient(120deg, #754b70, #bd7898, #e3a5b9);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 5px solid #efd0df;
+}
+
+.main-heading::before {
+    content: "✿";
+    position: absolute;
+    left: 8%;
+    top: 5px;
+    font-size: 100px;
+    color: rgba(255,255,255,0.12);
+}
+
+.main-heading::after {
+    content: "❀";
+    position: absolute;
+    right: 8%;
+    bottom: -30px;
+    font-size: 130px;
+    color: rgba(255,255,255,0.12);
+}
+
+.main-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.main-heading p {
+    margin: 0;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+
+
+/* CONTAINER */
+
+.container {
+    max-width: 1100px;
+}
+
+
+/* FORM CARD */
+
+.flower-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 22px;
+    border: 1px solid #f0dce6;
+    box-shadow: 0 8px 30px rgba(120,65,100,0.08);
+    position: relative;
+}
+
+
+/* FORM HEADING */
+
+.section-heading {
+    background: transparent;
+    color: #855674;
+    padding: 12px 0;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #f1dce7;
+    border-radius: 0;
+}
+
+.section-heading h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.section-heading i {
+    color: #bd7898;
+    margin-right: 10px;
+}
+
+
+/* FORM */
+
+.form-group {
+    margin-bottom: 23px;
+}
+
+label {
+    color: #76566b;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.form-control {
+    height: 48px;
+    background: #fff9fc;
+    border: 1px solid #ead8e3;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 14px;
+}
+
+.form-control:focus {
+    border-color: #bd7898;
+    box-shadow: 0 0 0 3px rgba(189,120,152,0.12);
+    background: white;
+}
+
+
+/* ADD BUTTON */
+
+.add-btn {
+    background: #bd7898;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: #a75f83;
+    color: white;
+    transform: translateY(-2px);
+}
+
+
+/* UPDATE BUTTON */
+
+.update-btn {
+    background: #829a83;
+    color: white;
+    border-radius: 10px;
+    padding: 13px;
+    font-weight: 700;
+}
+
+.update-btn:hover {
+    background: #657f67;
+    color: white;
+}
+
+
+/* COLLECTION SECTION */
+
+.mt-5 .section-heading {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* FLOWER CARD */
+
+.flower-item {
+    background: white;
+    border: 1px solid #f0dce6;
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 18px rgba(120,65,100,0.06);
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.flower-item::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 6px;
+    height: 100%;
+    background: #d9a3bd;
+}
+
+.flower-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(120,65,100,0.12);
+}
+
+.flower-item h5 {
+    font-family: 'Playfair Display', serif;
+    color: #a15c7e;
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.flower-item p {
+    font-size: 14px;
+    color: #796a75;
+    margin-bottom: 9px;
+}
+
+.flower-item p strong {
+    color: #674b5d;
+}
+
+
+/* FLOWER ICON */
+
+.flower-icon {
+    width: 75px;
+    height: 75px;
+    min-width: 75px;
+    background: #f8e7ef;
+    color: #bd7898;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    margin-right: 22px;
+}
+
+
+/* BUTTONS */
+
+.edit-btn {
+    background: #829a83;
+    color: white;
+    border-radius: 8px;
+    padding: 9px 16px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.edit-btn:hover {
+    background: #657f67;
+    color: white;
+}
+
+.remove-btn {
+    background: #d87988;
+    color: white;
+    border-radius: 8px;
+    padding: 9px 16px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.remove-btn:hover {
+    background: #c45c70;
+    color: white;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    .main-heading h2 {
+        font-size: 29px;
+    }
+
+    .flower-card {
+        padding: 20px;
+    }
+
+    .flower-item {
+        padding: 20px;
+    }
+
+}
+
+@media(max-width: 576px) {
+
+    .flower-icon {
+        width: 55px;
+        height: 55px;
+        min-width: 55px;
+        font-size: 24px;
+        margin-right: 12px;
+    }
+
+    .flower-actions {
+        width: 100%;
+        margin-top: 15px;
+    }
+
+}
+
