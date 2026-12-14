@@ -121,3 +121,33 @@ function createList(arr) {
 createList(flowerArr);
 
 
+// Edit Functionality
+
+function onEdit(ele){
+
+    let Edit_Id = ele. getAttribute('data-id')
+
+    let Edit_OBJ = flowerArr.find(flower => {return flower.flowerID == Edit_Id;
+        
+    });
+
+    console.log(Edit_OBJ)
+    
+    flowerNameControl.value = Edit_OBJ.flowerName;
+
+    categoryControl.value = Edit_OBJ.category;
+
+    colorControl.value = Edit_OBJ.color;
+
+    priceControl.value = Edit_OBJ.price;
+
+    quantityControl.value = Edit_OBJ.quantity;
+
+    availabilityControl.value = Edit_OBJ.availability;
+
+    flowerForm.setAttribute('edit-id',Edit_Id);
+
+    submitBtn.classList.add('d-none');
+    updateBtn.classList.remove('d-none');
+
+}
