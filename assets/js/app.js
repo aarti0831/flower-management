@@ -121,3 +121,36 @@ function createList(arr) {
 createList(flowerArr);
 
 
+//Add functionality 
+
+function onFlowerAdd(eve) {
+
+    eve.preventDefault();
+
+    let flowerObj = {
+        flowerName: flowerNameControl.value,
+        category: categoryControl.value,
+        color: colorControl.value,
+        price: priceControl.value,
+        quantity: quantityControl.value,
+        availability: availabilityControl.value,
+        flowerID: crypto.randomUUID()
+    };
+
+    flowerArr.push(flowerObj);
+
+    // saveTolocalstorage();
+    localStorage.setItem("flowerArr", JSON.stringify(flowerArr));
+
+    createList(flowerArr);
+
+    flowerForm.reset();
+
+    Swal.fire({
+        title: "Flower added successfully!",
+        icon: "success",
+        timer: 3000
+    });
+}
+
+flowerForm.addEventListener("submit", onFlowerAdd);
