@@ -119,5 +119,33 @@ function createList(arr) {
 }
 
 createList(flowerArr);
+function onRemove(ele) {
 
+    let getconfirm = confirm("Are you sure you want to remove this flower?");
+
+    if (getconfirm) {
+
+        let REMOVE_ID = ele.dataset.id;
+
+        let removeIndex = flowerArr.findIndex(flower => {
+            return flower.flowerID === REMOVE_ID;
+        });
+
+        if (removeIndex !== -1) {
+            flowerArr.splice(removeIndex, 1);
+        }
+
+        localStorage.setItem("flowerArr", JSON.stringify(flowerArr));
+
+        createList(flowerArr);
+
+        Swal.fire({
+            title: "Flower removed successfully!",
+            icon: "success",
+            timer: 3000
+        });
+
+    }
+
+}
 
