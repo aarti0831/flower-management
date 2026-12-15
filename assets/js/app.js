@@ -121,3 +121,28 @@ function createList(arr) {
 createList(flowerArr);
 
 
+// update Functionality
+function onupdate(ele){
+    let update_Id=ele.getAttribute('edit_id')
+    console.log(update_Id)
+    let update_Obj={
+        flowerID:update_Id,
+        flowerName:flowerNameControl.value,
+        category:categoryControl.value,
+        color:colorControl.value,
+        price:priceControl.value,
+        quantity:quantityControl.value,
+        availability:availabilityControl.value,
+        flowerList:flowerList.value
+    }
+    let getIndex=flowerArr.findIndex(e=>{
+        return e.flowerID == update_Id
+    })
+    flowerArr[getIndex]=update_Obj
+    flowerForm.reset()
+    submitBtn.classList.remove('d-none')
+    updateBtn.classList.add('d-none')
+    flowerForm.removeAttribute('edit_id')
+
+}
+updateBtn.addEventListener('click',onupdate)
